@@ -1,0 +1,455 @@
+{
+	"frames": {
+		"playerMove0000.png": {
+			"frame": {
+				"x": 1,
+				"y": 1,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0001.png": {
+			"frame": {
+				"x": 73,
+				"y": 1,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0002.png": {
+			"frame": {
+				"x": 145,
+				"y": 1,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0003.png": {
+			"frame": {
+				"x": 217,
+				"y": 1,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0004.png": {
+			"frame": {
+				"x": 289,
+				"y": 1,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0005.png": {
+			"frame": {
+				"x": 361,
+				"y": 1,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0006.png": {
+			"frame": {
+				"x": 433,
+				"y": 1,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0007.png": {
+			"frame": {
+				"x": 505,
+				"y": 1,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0008.png": {
+			"frame": {
+				"x": 1,
+				"y": 213,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0009.png": {
+			"frame": {
+				"x": 73,
+				"y": 213,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0010.png": {
+			"frame": {
+				"x": 145,
+				"y": 213,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0011.png": {
+			"frame": {
+				"x": 217,
+				"y": 213,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0012.png": {
+			"frame": {
+				"x": 289,
+				"y": 213,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0013.png": {
+			"frame": {
+				"x": 361,
+				"y": 213,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0014.png": {
+			"frame": {
+				"x": 433,
+				"y": 213,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0015.png": {
+			"frame": {
+				"x": 505,
+				"y": 213,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0016.png": {
+			"frame": {
+				"x": 577,
+				"y": 1,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0017.png": {
+			"frame": {
+				"x": 577,
+				"y": 213,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0018.png": {
+			"frame": {
+				"x": 1,
+				"y": 425,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0019.png": {
+			"frame": {
+				"x": 73,
+				"y": 425,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0020.png": {
+			"frame": {
+				"x": 145,
+				"y": 425,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		},
+		"playerMove0021.png": {
+			"frame": {
+				"x": 217,
+				"y": 425,
+				"w": 70,
+				"h": 210
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 70,
+				"h": 210
+			},
+			"sourceSize": {
+				"w": 70,
+				"h": 210
+			}
+		}
+	},
+	"meta": {
+		"app": "http://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"image": "playerMoveAtlas.png",
+		"format": "RGBA8888",
+		"size": {
+			"w": 648,
+			"h": 636
+		},
+		"scale": "1"
+	}
+}

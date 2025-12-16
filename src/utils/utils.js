@@ -1,0 +1,20 @@
+// utils/utils.js
+export { PLAYER_CONFIG, createPlayer } from "./player.js";
+export { setupCamera, setupControls } from "./gameControls.js";
+export { preloadBackground, createBackground } from "./background.js";
+export { ZoneHelper } from "./zoneHelper.js";
+export { fullscreenButton } from "./fullscreenButton.js";
+export { Dialog } from "./dialog.js";
+export { GameState } from "./gameState.js";
+export { UIManager } from "./uIManager.js";
+export { UIPanel } from "./uIPanel.js";
+export { FridgeGame } from "./fridgeGame.js";
+export { SausageGame } from "./sausageGame.js";
+export { FlyingEmoji } from "./flyingEmoji.js";
+export { PuzzleRotateGame } from "./puzzleRotateGame.js";
+export { WeighingGame } from "./weighingGame.js";
+export { MemoryGame } from "./memoryGame.js";
+export { FindDifferenceGame } from "./findDifferenceGame.js";
+export { WordInputGame } from "./wordInputGame.js";
+export { RiddleGame } from "./reddleGame.js";
+export { RainbowRiddleGame } from "./rinbowRiddleGame.js";

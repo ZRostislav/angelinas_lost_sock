@@ -1,0 +1,215 @@
+{
+	"frames": {
+		"maks0000.png": {
+			"frame": {
+				"x": 1,
+				"y": 1,
+				"w": 80,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 260
+			}
+		},
+		"maks0001.png": {
+			"frame": {
+				"x": 83,
+				"y": 1,
+				"w": 80,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 260
+			}
+		},
+		"maks0002.png": {
+			"frame": {
+				"x": 165,
+				"y": 1,
+				"w": 80,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 260
+			}
+		},
+		"maks0003.png": {
+			"frame": {
+				"x": 247,
+				"y": 1,
+				"w": 80,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 260
+			}
+		},
+		"maks0004.png": {
+			"frame": {
+				"x": 329,
+				"y": 1,
+				"w": 80,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 260
+			}
+		},
+		"maks0005.png": {
+			"frame": {
+				"x": 411,
+				"y": 1,
+				"w": 80,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 260
+			}
+		},
+		"maks0006.png": {
+			"frame": {
+				"x": 1,
+				"y": 263,
+				"w": 80,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 260
+			}
+		},
+		"maks0007.png": {
+			"frame": {
+				"x": 83,
+				"y": 263,
+				"w": 80,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 260
+			}
+		},
+		"maks0008.png": {
+			"frame": {
+				"x": 165,
+				"y": 263,
+				"w": 80,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 260
+			}
+		},
+		"maks0009.png": {
+			"frame": {
+				"x": 247,
+				"y": 263,
+				"w": 80,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 260
+			}
+		}
+	},
+	"meta": {
+		"app": "http://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"image": "npcMaksAtlas.png",
+		"format": "RGBA8888",
+		"size": {
+			"w": 492,
+			"h": 524
+		},
+		"scale": "1"
+	}
+}

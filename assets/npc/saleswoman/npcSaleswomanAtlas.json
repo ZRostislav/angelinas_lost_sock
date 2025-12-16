@@ -1,0 +1,315 @@
+{
+	"frames": {
+		"saleswoman0000.png": {
+			"frame": {
+				"x": 1,
+				"y": 1,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0001.png": {
+			"frame": {
+				"x": 83,
+				"y": 1,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0002.png": {
+			"frame": {
+				"x": 165,
+				"y": 1,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0003.png": {
+			"frame": {
+				"x": 247,
+				"y": 1,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0004.png": {
+			"frame": {
+				"x": 329,
+				"y": 1,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0005.png": {
+			"frame": {
+				"x": 1,
+				"y": 143,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0006.png": {
+			"frame": {
+				"x": 83,
+				"y": 143,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0007.png": {
+			"frame": {
+				"x": 165,
+				"y": 143,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0008.png": {
+			"frame": {
+				"x": 247,
+				"y": 143,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0009.png": {
+			"frame": {
+				"x": 329,
+				"y": 143,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0010.png": {
+			"frame": {
+				"x": 411,
+				"y": 1,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0011.png": {
+			"frame": {
+				"x": 411,
+				"y": 143,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0012.png": {
+			"frame": {
+				"x": 1,
+				"y": 285,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0013.png": {
+			"frame": {
+				"x": 83,
+				"y": 285,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		},
+		"saleswoman0014.png": {
+			"frame": {
+				"x": 165,
+				"y": 285,
+				"w": 80,
+				"h": 140
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 140
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 140
+			}
+		}
+	},
+	"meta": {
+		"app": "http://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"image": "npcSaleswomanAtlas.png",
+		"format": "RGBA8888",
+		"size": {
+			"w": 492,
+			"h": 426
+		},
+		"scale": "1"
+	}
+}

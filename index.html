@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Потерянный Носок Ангелины</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <style>
+      @font-face {
+        font-family: "IthacaFont";
+        src: url("./assets/fonts/Ithaca.ttf") format("truetype");
+        font-weight: normal;
+        font-style: normal;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+      }
+      body {
+        background-color: #1f1f1f;
+        font-family: "IthacaFont", fallback_fonts, sans-serif;
+      }
+      #game-container {
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="game-container"></div>
+    <!-- WebFont Loader -->
+    <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"></script>
+    <!-- Phaser -->
+    <script src="./phaser.js"></script>
+    <!-- Основной скрипт -->
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

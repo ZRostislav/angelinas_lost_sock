@@ -1,0 +1,115 @@
+{
+  "frames": {
+    "dima0000.png": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 80,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 250
+      }
+    },
+    "dima0001.png": {
+      "frame": {
+        "x": 83,
+        "y": 1,
+        "w": 80,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 250
+      }
+    },
+    "dima0002.png": {
+      "frame": {
+        "x": 165,
+        "y": 1,
+        "w": 80,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 250
+      }
+    },
+    "dima0003.png": {
+      "frame": {
+        "x": 247,
+        "y": 1,
+        "w": 80,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 250
+      }
+    },
+    "dima0004.png": {
+      "frame": {
+        "x": 1,
+        "y": 253,
+        "w": 80,
+        "h": 250
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 250
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 250
+      }
+    }
+  },
+  "meta": {
+    "app": "http://www.codeandweb.com/texturepacker",
+    "version": "1.0",
+    "image": "npcDimaAtlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 328,
+      "h": 504
+    },
+    "scale": "1"
+  }
+}

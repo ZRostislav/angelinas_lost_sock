@@ -1,0 +1,115 @@
+{
+	"frames": {
+		"doorOpen0000.png": {
+			"frame": {
+				"x": 1,
+				"y": 1,
+				"w": 210,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 210,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 210,
+				"h": 260
+			}
+		},
+		"doorOpen0001.png": {
+			"frame": {
+				"x": 213,
+				"y": 1,
+				"w": 210,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 210,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 210,
+				"h": 260
+			}
+		},
+		"doorOpen0002.png": {
+			"frame": {
+				"x": 1,
+				"y": 263,
+				"w": 210,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 210,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 210,
+				"h": 260
+			}
+		},
+		"doorOpen0003.png": {
+			"frame": {
+				"x": 213,
+				"y": 263,
+				"w": 210,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 210,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 210,
+				"h": 260
+			}
+		},
+		"doorOpen0004.png": {
+			"frame": {
+				"x": 425,
+				"y": 1,
+				"w": 210,
+				"h": 260
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 210,
+				"h": 260
+			},
+			"sourceSize": {
+				"w": 210,
+				"h": 260
+			}
+		}
+	},
+	"meta": {
+		"app": "http://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"image": "doorOpenAtlas.png",
+		"format": "RGBA8888",
+		"size": {
+			"w": 636,
+			"h": 524
+		},
+		"scale": "1"
+	}
+}

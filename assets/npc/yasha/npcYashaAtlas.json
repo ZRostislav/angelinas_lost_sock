@@ -1,0 +1,215 @@
+{
+	"frames": {
+		"yasha0000.png": {
+			"frame": {
+				"x": 1,
+				"y": 1,
+				"w": 80,
+				"h": 160
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 160
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 160
+			}
+		},
+		"yasha0001.png": {
+			"frame": {
+				"x": 83,
+				"y": 1,
+				"w": 80,
+				"h": 160
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 160
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 160
+			}
+		},
+		"yasha0002.png": {
+			"frame": {
+				"x": 165,
+				"y": 1,
+				"w": 80,
+				"h": 160
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 160
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 160
+			}
+		},
+		"yasha0003.png": {
+			"frame": {
+				"x": 247,
+				"y": 1,
+				"w": 80,
+				"h": 160
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 160
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 160
+			}
+		},
+		"yasha0004.png": {
+			"frame": {
+				"x": 1,
+				"y": 163,
+				"w": 80,
+				"h": 160
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 160
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 160
+			}
+		},
+		"yasha0005.png": {
+			"frame": {
+				"x": 83,
+				"y": 163,
+				"w": 80,
+				"h": 160
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 160
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 160
+			}
+		},
+		"yasha0006.png": {
+			"frame": {
+				"x": 165,
+				"y": 163,
+				"w": 80,
+				"h": 160
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 160
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 160
+			}
+		},
+		"yasha0007.png": {
+			"frame": {
+				"x": 247,
+				"y": 163,
+				"w": 80,
+				"h": 160
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 160
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 160
+			}
+		},
+		"yasha0008.png": {
+			"frame": {
+				"x": 329,
+				"y": 1,
+				"w": 80,
+				"h": 160
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 160
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 160
+			}
+		},
+		"yasha0009.png": {
+			"frame": {
+				"x": 329,
+				"y": 163,
+				"w": 80,
+				"h": 160
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 160
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 160
+			}
+		}
+	},
+	"meta": {
+		"app": "http://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"image": "npcYashaAtlas.png",
+		"format": "RGBA8888",
+		"size": {
+			"w": 410,
+			"h": 324
+		},
+		"scale": "1"
+	}
+}

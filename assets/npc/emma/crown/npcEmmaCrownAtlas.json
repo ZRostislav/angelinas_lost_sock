@@ -1,0 +1,215 @@
+{
+	"frames": {
+		"npcEmmaCrown0000.png": {
+			"frame": {
+				"x": 1,
+				"y": 1,
+				"w": 80,
+				"h": 150
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 150
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 150
+			}
+		},
+		"npcEmmaCrown0001.png": {
+			"frame": {
+				"x": 83,
+				"y": 1,
+				"w": 80,
+				"h": 150
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 150
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 150
+			}
+		},
+		"npcEmmaCrown0002.png": {
+			"frame": {
+				"x": 165,
+				"y": 1,
+				"w": 80,
+				"h": 150
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 150
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 150
+			}
+		},
+		"npcEmmaCrown0003.png": {
+			"frame": {
+				"x": 247,
+				"y": 1,
+				"w": 80,
+				"h": 150
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 150
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 150
+			}
+		},
+		"npcEmmaCrown0004.png": {
+			"frame": {
+				"x": 1,
+				"y": 153,
+				"w": 80,
+				"h": 150
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 150
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 150
+			}
+		},
+		"npcEmmaCrown0005.png": {
+			"frame": {
+				"x": 83,
+				"y": 153,
+				"w": 80,
+				"h": 150
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 150
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 150
+			}
+		},
+		"npcEmmaCrown0006.png": {
+			"frame": {
+				"x": 165,
+				"y": 153,
+				"w": 80,
+				"h": 150
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 150
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 150
+			}
+		},
+		"npcEmmaCrown0007.png": {
+			"frame": {
+				"x": 247,
+				"y": 153,
+				"w": 80,
+				"h": 150
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 150
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 150
+			}
+		},
+		"npcEmmaCrown0008.png": {
+			"frame": {
+				"x": 329,
+				"y": 1,
+				"w": 80,
+				"h": 150
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 150
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 150
+			}
+		},
+		"npcEmmaCrown0009.png": {
+			"frame": {
+				"x": 329,
+				"y": 153,
+				"w": 80,
+				"h": 150
+			},
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": {
+				"x": 0,
+				"y": 0,
+				"w": 80,
+				"h": 150
+			},
+			"sourceSize": {
+				"w": 80,
+				"h": 150
+			}
+		}
+	},
+	"meta": {
+		"app": "http://www.codeandweb.com/texturepacker",
+		"version": "1.0",
+		"image": "npcEmmaCrownAtlas.png",
+		"format": "RGBA8888",
+		"size": {
+			"w": 410,
+			"h": 304
+		},
+		"scale": "1"
+	}
+}

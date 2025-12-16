@@ -1,0 +1,115 @@
+{
+  "frames": {
+    "alex0000.png": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 70,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 210
+      }
+    },
+    "alex0001.png": {
+      "frame": {
+        "x": 73,
+        "y": 1,
+        "w": 70,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 210
+      }
+    },
+    "alex0002.png": {
+      "frame": {
+        "x": 145,
+        "y": 1,
+        "w": 70,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 210
+      }
+    },
+    "alex0003.png": {
+      "frame": {
+        "x": 217,
+        "y": 1,
+        "w": 70,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 210
+      }
+    },
+    "alex0004.png": {
+      "frame": {
+        "x": 1,
+        "y": 213,
+        "w": 70,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 210
+      }
+    }
+  },
+  "meta": {
+    "app": "http://www.codeandweb.com/texturepacker",
+    "version": "1.0",
+    "image": "npcAlexAtlas.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 288,
+      "h": 424
+    },
+    "scale": "1"
+  }
+}
